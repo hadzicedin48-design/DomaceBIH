@@ -26,6 +26,8 @@ a { color: #1a5c2e; }
 <li><strong>Podaci profila:</strong> ime, email adresa, grad, profilna fotografija, biografija, broj telefona (ako ga korisnik odluči prikazati).</li>
 <li><strong>Sadržaj koji kreirate:</strong> oglasi (naziv, cijena, opis, fotografije, lokacija), poruke u chatu.</li>
 <li><strong>Podaci o korištenju:</strong> broj posjeta oglasa, omiljeni oglasi (lokalno ili u cloud-u).</li>
+<li><strong>Podaci o lokaciji:</strong> grad/naselje koje unesete i opcionalna GPS lokacija (koordinate) ako odobrite pristup lokaciji radi prikaza oglasa u blizini i na mapi.</li>
+<li><strong>Identifikatori uređaja i sesije:</strong> nasumično generisani identifikator uređaja (<code>deviceId</code>) i anonimni identifikator gosta (<code>guestId</code> / Firebase anonimni UID) koji se koriste za chat, statistiku posjeta i sprječavanje zloupotreba.</li>
 </ul>
 
 <h2>3. Kako koristimo podatke</h2>
@@ -40,6 +42,7 @@ a { color: #1a5c2e; }
 
 <h2>4. Dijeljenje podataka</h2>
 <p>Podaci se pohranjuju putem Google Firebase usluga (Authentication, Firestore, Cloud Messaging). Firebase djeluje kao procesor podataka u skladu sa svojim politikama. Ne dijelimo lične podatke s drugim trećim stranama, osim kada je to zakonski obavezno.</p>
+<p>Za prikaz mapa i pretvaranje GPS koordinata u naziv mjesta koristi se OpenStreetMap / Nominatim servis. Gosti mogu koristiti chat putem Firebase anonimne prijave.</p>
 
 <h2>5. Push notifikacije</h2>
 <p>Aplikacija može slati push notifikacije (nove poruke, obavijesti). Možete ih isključiti u postavkama uređaja ili unutar aplikacije.</p>
